@@ -98,7 +98,7 @@
 </tr>
 
 <tr align="left">
-    <th>10</th>
+    <th>11</th>
     <th>PHP</th>
     <th>Rasmus Lerdorf</th>
    <th>1994</th>
@@ -107,7 +107,7 @@
 </tr>
 
 <tr align="left">
-    <th>11</th>
+    <th>12</th>
     <th>Python</th>
     <th>Guido van Rossum</th>
    <th>1994</th>
@@ -116,7 +116,7 @@
 </tr>
 
 <tr align="left">
-    <th>12</th>
+    <th>13</th>
     <th>Ruby</th>
     <th>Yukihiro Matsumoto</th>
    <th></th>
@@ -125,7 +125,7 @@
 </tr>
 
 <tr align="left">
-    <th>12</th>
+    <th>14</th>
     <th>Visual Basic</th>
     <th>Alan Cooper</th>
    <th>1987</th>
