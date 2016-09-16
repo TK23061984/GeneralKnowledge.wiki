@@ -128,7 +128,7 @@
     <th>12</th>
     <th>Visual Basic</th>
     <th>Alan Cooper</th>
-   <th>1987/th>
+   <th>1987</th>
    <th></th>
    <th></th>
 </tr>
