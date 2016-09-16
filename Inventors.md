@@ -1,10 +1,5 @@
 <table>
-<Columns>
-<S.No>
-<Inventors>
-<Year>
-<Comment>
-</Columns>
+<Columns>S.No</Columns>
 <Row>
 
 </Row>
