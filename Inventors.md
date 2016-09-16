@@ -1,4 +1,4 @@
-<table Style="Border:1px">
+<table border=1>
 <Columns>S.No</Columns>
 <Columns>Inventors</Columns>
 <Columns>Year</Columns>
