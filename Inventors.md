@@ -24,4 +24,94 @@
    <th>Bell Telephone Labs</th>
    <th></th>
 </tr>
+
+<tr align="left">
+    <th>3</th>
+    <th>C++</th>
+    <th>Bjarne Stroustrup</th>
+   <th>1979</th>
+   <th></th>
+   <th></th>
+</tr>
+
+<tr align="left">
+    <th>4</th>
+    <th>C#</th>
+    <th>Anders Hejlsberg</th>
+   <th></th>
+   <th></th>
+   <th></th>
+</tr>
+
+<tr align="left">
+    <th>5</th>
+    <th>COBOL</th>
+    <th>Grace Hopper</th>
+   <th></th>
+   <th></th>
+   <th></th>
+</tr>
+
+<tr align="left">
+    <th>6</th>
+    <th>Delphi </th>
+    <th>Anders Hejlsberg</th>
+   <th></th>
+   <th></th>
+   <th></th>
+</tr>
+
+<tr align="left">
+    <th>7</th>
+    <th>FORTRAN</th>
+    <th>John Backus</th>
+   <th></th>
+   <th></th>
+   <th></th>
+</tr>
+
+<tr align="left">
+    <th>8</th>
+    <th>Java</th>
+    <th>James Gosling</th>
+   <th>1991</th>
+   <th></th>
+   <th></th>
+</tr>
+
+<tr align="left">
+    <th>9</th>
+    <th>JavaScript</th>
+    <th>Brendan Eich</th>
+   <th>1995</th>
+   <th></th>
+   <th></th>
+</tr>
+
+<tr align="left">
+    <th>10</th>
+    <th>Perl</th>
+    <th>Larry Wall</th>
+   <th>1987</th>
+   <th></th>
+   <th></th>
+</tr>
+
+<tr align="left">
+    <th>10</th>
+    <th>PHP</th>
+    <th>Rasmus Lerdorf</th>
+   <th>1994</th>
+   <th></th>
+   <th></th>
+</tr>
+
+<tr align="left">
+    <th>10</th>
+    <th>PHP</th>
+    <th>Rasmus Lerdorf</th>
+   <th>1994</th>
+   <th></th>
+   <th></th>
+</tr>
 </table>
